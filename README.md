@@ -261,12 +261,17 @@ The report contains **3 pages**, all cross-filtered by a common set of slicers: 
 ### 1️⃣ CC Transaction Report
 Top-line KPIs — **Revenue: 57M | Total Interest: 7.98M | Transaction Amount: 45.5M | Transaction Count: 667.2K** — alongside a revenue-by-card-category breakdown table, quarterly Revenue vs. Transaction Count trend, and revenue splits by expenditure type, education level, and customer job.
 
+![CC Transaction Report](screenshots/transaction_report.png)
+
 ### 2️⃣ CC Customer Report
 Customer-centric view — Revenue, Interest, **Total Income: 588M**, and **Average Customer Satisfaction Score: 3.19** — with revenue segmented by state, marital status, dependent count, education level, and age group, plus a weekly revenue trend line.
+
+![CC Customer Report](screenshots/customer_report.png)
 
 ### 3️⃣ Insight Page
 The operational/risk page — a **week-over-week revenue movement table**, an **overall delinquency-rate breakdown**, a **delinquency rate by customer job** cross-tab, and a full-year transaction amount trend by week.
 
+![Insight Page](screenshots/insight_page.png)
 ---
 
 ## 💡 Key Business Insights
